@@ -173,4 +173,4 @@ AI-powered educational platform that enables teachers to effortlessly create tai
 
 <p align="center"><a href="https://sebastien.morel.me"><b>More on sebastien.morel.me →</b></a></p>
 
-<img align="right" src="https://img.shields.io/badge/Updated%20on-12--05--2026%2016%3A55%3A13-green?style=flat-square&amp;labelColor=black" alt="Updated on 12-05-2026 16:55:13"/>
+<img align="right" src="https://img.shields.io/badge/Updated%20on-12--12--2026%2017%3A03%3A56-green?style=flat-square&amp;labelColor=black" alt="Updated on 12-12-2026 17:03:56"/>
